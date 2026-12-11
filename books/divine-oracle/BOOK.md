@@ -14,6 +14,9 @@ The Divine Oracle begins with a simple discipline: wonder without surrendering d
 1. **Foundations:** What do we mean by origin, reality, knowledge, and truth?
    - *Cosmology: The Observable Universe and the Question of Beginnings*
    - *Consciousness: Experience, Mind, and Open Questions*
+   - *Matter, Energy, Space, and Time: A Physical Framework*
+   - *Emergence and Complexity: How Patterns Form*
+   - *Time, Being, and Becoming: A Philosophical Inquiry*
 2. **Creation:** How do natural processes, human creativity, and spiritual accounts describe beginnings?
    - *Creative Becoming: Intention, Practice, and Revision*
    - *Stewardship: Care for the Created World*
