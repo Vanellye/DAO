@@ -19,8 +19,10 @@ The Divine Oracle begins with a simple discipline: wonder without surrendering d
    - *Stewardship: Care for the Created World*
    - *The Art of Becoming* (local chapter; not yet present in the remote branch)
 3. **God and magic:** How have people used divine and magical language to express awe, agency, mystery, and transformation?
+   - *Symbol, Ritual, and Meaning*
 4. **Ascension:** How can learning, ethical action, humility, and care describe a meaningful ascent?
 5. **Universal laws:** What distinguishes physical laws, mathematical relationships, ethical principles, and symbolic rules?
+   - *What Makes a Law? Scope, Evidence, and Explanation*
 
 ## A map of knowing
 
