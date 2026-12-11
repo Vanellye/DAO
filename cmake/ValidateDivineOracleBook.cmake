@@ -14,9 +14,11 @@ set(required_files
   god-magic/meaning-of-magic.md
   god-magic/symbol-ritual-and-meaning.md
   ascension/ascension-as-learning.md
+  ascension/discipline-of-wisdom.md
   universal-laws/laws-and-models.md
   universal-laws/what-makes-a-law.md
   appendices/glossary.md
+  appendices/source-register.md
 )
 
 set(missing_files "")
