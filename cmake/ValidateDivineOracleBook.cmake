@@ -1,0 +1,29 @@
+if(NOT DEFINED BOOK_ROOT OR NOT IS_DIRECTORY "${BOOK_ROOT}")
+  message(FATAL_ERROR "BOOK_ROOT must identify books/divine-oracle")
+endif()
+
+set(required_files
+  README.md
+  BOOK.md
+  foundations/origin-and-evidence.md
+  creation/creation-philosophy.md
+  god-magic/meaning-of-magic.md
+  ascension/ascension-as-learning.md
+  universal-laws/laws-and-models.md
+  appendices/glossary.md
+)
+
+set(missing_files "")
+foreach(relative_path IN LISTS required_files)
+  if(NOT EXISTS "${BOOK_ROOT}/${relative_path}")
+    list(APPEND missing_files "${relative_path}")
+  endif()
+endforeach()
+
+if(missing_files)
+  list(JOIN missing_files "\n  - " missing_report)
+  message(FATAL_ERROR "Divine Oracle manuscript is incomplete:\n  - ${missing_report}")
+endif()
+
+message(STATUS "Divine Oracle manuscript structure is complete.")
+message(STATUS "This check verifies file presence only; it does not certify factual or spiritual claims.")
