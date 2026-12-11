@@ -9,6 +9,8 @@ set(required_files
   foundations/cosmology-and-the-observable-universe.md
   foundations/consciousness-and-experience.md
   creation/creation-philosophy.md
+  creation/creative-becoming-and-practice.md
+  creation/stewardship-and-the-created-world.md
   god-magic/meaning-of-magic.md
   ascension/ascension-as-learning.md
   universal-laws/laws-and-models.md
