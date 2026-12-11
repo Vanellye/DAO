@@ -8,6 +8,9 @@ set(required_files
   foundations/origin-and-evidence.md
   foundations/cosmology-and-the-observable-universe.md
   foundations/consciousness-and-experience.md
+  foundations/matter-energy-space-and-time.md
+  foundations/emergence-and-complexity.md
+  foundations/time-being-and-becoming.md
   creation/creation-philosophy.md
   creation/creative-becoming-and-practice.md
   creation/stewardship-and-the-created-world.md
