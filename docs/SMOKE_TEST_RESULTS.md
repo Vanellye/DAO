@@ -1,16 +1,18 @@
-# DAO v0.1 Smoke Test Results
+# DAO v0.2 Development Smoke Test Results
 
-Environment: local Kotlin compiler (`kotlinc`) and Java runtime.
+Environment: Debian-based execution environment, Kotlin compiler 1.9.0, Java runtime 21.0.12.
 
-Results:
-- Main Kotlin sources compiled successfully.
-- CLI launched and reported 17 faculties (7 core, 10 expanded).
-- Smoke checks passed for faculty counts, mixed epistemic-class handling, unknown-query handling, and Null Boundary authorization.
+Executed checks:
+- Main Kotlin source set compiled successfully with `kotlinc`.
+- CLI launched successfully.
+- CLI reported 17 faculties: 7 core and 10 expanded.
+- CLI confirmed standalone mode and adapters disabled by default.
+- Output explicitly distinguishes philosophical/symbolic models from empirical proof.
 
-Not yet verified:
-- Gradle build/test task (Gradle was not available in the execution environment).
-- JUnit/Kotlin test suite execution.
-- GitHub repository creation or remote push.
-- Integration adapters and UI.
+Not executed:
+- Gradle build/test task (Gradle is not installed in this environment).
+- JUnit/Kotlin test suite.
+- Full G1–G16 gate certification.
+- Integration adapters, persistent storage, import/export, or UI.
 
-These are local smoke-test results, not a release certification.
+These are local compile and CLI smoke checks only. They do not certify a release or prove the unexecuted tests pass.
