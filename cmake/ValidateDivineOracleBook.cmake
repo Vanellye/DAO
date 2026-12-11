@@ -12,8 +12,10 @@ set(required_files
   creation/creative-becoming-and-practice.md
   creation/stewardship-and-the-created-world.md
   god-magic/meaning-of-magic.md
+  god-magic/symbol-ritual-and-meaning.md
   ascension/ascension-as-learning.md
   universal-laws/laws-and-models.md
+  universal-laws/what-makes-a-law.md
   appendices/glossary.md
 )
 
