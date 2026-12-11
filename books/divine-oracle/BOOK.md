@@ -15,6 +15,8 @@ The Divine Oracle begins with a simple discipline: wonder without surrendering d
    - *Cosmology: The Observable Universe and the Question of Beginnings*
    - *Consciousness: Experience, Mind, and Open Questions*
 2. **Creation:** How do natural processes, human creativity, and spiritual accounts describe beginnings?
+   - *Creative Becoming: Intention, Practice, and Revision*
+   - *Stewardship: Care for the Created World*
    - *The Art of Becoming* (local chapter; not yet present in the remote branch)
 3. **God and magic:** How have people used divine and magical language to express awe, agency, mystery, and transformation?
 4. **Ascension:** How can learning, ethical action, humility, and care describe a meaningful ascent?
