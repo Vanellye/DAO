@@ -6,6 +6,8 @@ set(required_files
   README.md
   BOOK.md
   foundations/origin-and-evidence.md
+  foundations/cosmology-and-the-observable-universe.md
+  foundations/consciousness-and-experience.md
   creation/creation-philosophy.md
   god-magic/meaning-of-magic.md
   ascension/ascension-as-learning.md
