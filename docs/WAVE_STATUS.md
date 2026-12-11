@@ -8,11 +8,11 @@
 | W4 Creation laboratory | `CreationLab` | Implemented; main source compile passed | Review-required proposal model |
 | W5 Audit and continuity | `AuditLedger` | Implemented; main source compile passed | Ordered in-memory event snapshot; not persistent storage |
 | W6 Bounded orchestration | `WaveOrchestrator` | Implemented; main source compile passed | Deterministic capped local planning; external tasks deferred |
-| W7 Verification expansion | Unit/regression suite + CI workflow | Tests added; CI currently failing and diagnosis blocked | Latest observed GitHub Actions run #7 (ID `48870576245`) failed; earlier run #5 (ID `48870457424`) also failed. Job-step listing returned no steps and log retrieval returned NOT_FOUND, so the failure cause is not yet established. |
+| W7 Verification expansion | Unit/regression suite + CI workflow | Tests added; CI currently failing and diagnosis blocked | Latest observed GitHub Actions run #10 (ID `48870635080`) failed; earlier runs #7 (ID `48870576245`) and #5 (ID `48870457424`) also failed. Run #10 reports a failed `test` job (ID `150285837861`), but the job-step endpoint returned an empty list and log retrieval returned NOT_FOUND / BlobNotFound. The failure cause is not established. |
 | W8 Adapter contracts | Local/mock contract registry | Implemented; local smoke passed; CI validation pending | Disabled-by-default registry; allowlist, consent, governance denial, exception boundary; EXTERNAL transport blocked |
 
 ## W7 evidence requirements
-Committed tests are not considered passed until a successful Gradle/JUnit run is inspected. Workflow uses Java 17 and Gradle 8.10.2. Latest observed CI attempt: run #7, ID `48870576245`, conclusion `failure`. Connector retrieval returned an empty step list and unavailable job logs; do not infer a cause or mark tests passed.
+Committed tests are not considered passed until a successful Gradle/JUnit run is inspected. Workflow uses Java 17 and Gradle 8.10.2. Latest observed CI attempt: run #10, ID `48870635080`, conclusion `failure`. The `test` job (ID `150285837861`) has no retrievable step summaries or logs through the available GitHub connector; do not infer a cause or mark tests passed. Earlier failures include runs #7 and #5.
 
 ## W8 limits
 No external adapters are connected. Timeout is contract metadata only for synchronous local mocks; it is not enforced cancellation. Consent is a call-level gate, not a persistent consent ledger. External transport requires a separate security review and explicit authorization.
