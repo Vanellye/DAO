@@ -49,4 +49,4 @@ The generated chapter is created under `books/divine-oracle/` and remains editab
 - `god-magic/` — divine language, wonder, and symbolic magic.
 - `ascension/` — growth, wisdom, and responsibility.
 - `universal-laws/` — natural regularities and philosophical principles.
-- `appendices/` — shared vocabulary.
+- `appendices/` — shared vocabulary and source provenance register.
