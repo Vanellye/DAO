@@ -12,7 +12,10 @@ The Divine Oracle begins with a simple discipline: wonder without surrendering d
 ## The path through this book
 
 1. **Foundations:** What do we mean by origin, reality, knowledge, and truth?
+   - *Cosmology: The Observable Universe and the Question of Beginnings*
+   - *Consciousness: Experience, Mind, and Open Questions*
 2. **Creation:** How do natural processes, human creativity, and spiritual accounts describe beginnings?
+   - *The Art of Becoming* (local chapter; not yet present in the remote branch)
 3. **God and magic:** How have people used divine and magical language to express awe, agency, mystery, and transformation?
 4. **Ascension:** How can learning, ethical action, humility, and care describe a meaningful ascent?
 5. **Universal laws:** What distinguishes physical laws, mathematical relationships, ethical principles, and symbolic rules?
