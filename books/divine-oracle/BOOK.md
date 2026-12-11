@@ -21,8 +21,11 @@ The Divine Oracle begins with a simple discipline: wonder without surrendering d
 3. **God and magic:** How have people used divine and magical language to express awe, agency, mystery, and transformation?
    - *Symbol, Ritual, and Meaning*
 4. **Ascension:** How can learning, ethical action, humility, and care describe a meaningful ascent?
+   - *The Discipline of Wisdom: Attention, Learning, and Judgment*
 5. **Universal laws:** What distinguishes physical laws, mathematical relationships, ethical principles, and symbolic rules?
    - *What Makes a Law? Scope, Evidence, and Explanation*
+
+   - *Source Register and Provenance Guide* (appendix)
 
 ## A map of knowing
 
