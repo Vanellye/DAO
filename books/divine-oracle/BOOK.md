@@ -25,7 +25,10 @@ The Divine Oracle begins with a simple discipline: wonder without surrendering d
 5. **Universal laws:** What distinguishes physical laws, mathematical relationships, ethical principles, and symbolic rules?
    - *What Makes a Law? Scope, Evidence, and Explanation*
 
-   - *Source Register and Provenance Guide* (appendix)
+## Appendix — Sources and shared vocabulary
+
+- *Source Register and Provenance Guide*
+- `appendices/glossary.md` — working vocabulary
 
 ## A map of knowing
 
